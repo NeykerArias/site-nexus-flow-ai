@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexus Flow AI | Agentes inteligentes e automação comercial</title><meta name="description" content="Agentes inteligentes e automação comercial para empresas: atendimento, qualificação, follow-up e CRM conectados.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="demo-bar">Demonstração criada pela ARIAS Tecnologia · o site final fica no domínio da empresa</div>
+<header class="header"><a class="brand" href="index.html" aria-label="Nexus Flow AI - início"><span class="brand-mark">N</span><span>NEXUS FLOW AI<small>AGENTES · AUTOMAÇÃO COMERCIAL</small></span></a>
+<nav class="nav" aria-label="Navegação principal"><a class="active" href="index.html">Início</a><a class="" href="servicos.html">Soluções</a><a class="" href="sobre.html">A Nexus</a><a class="" href="contato.html">Contato</a></nav>
+<a class="header-cta" href="contato.html">Iniciar Teste Gratuito ↗</a>
+<button id="menu-button" aria-label="Abrir menu" aria-expanded="false">☰</button></header>
+<div id="mobile-menu" class="mobile-menu"><a href="index.html">Início</a><a href="servicos.html">Soluções</a><a href="sobre.html">A Nexus</a><a href="contato.html">Contato</a><a href="contato.html">Iniciar Teste Gratuito ↗</a></div>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">Agentes inteligentes para empresas</p>
+ <h1>Vendas que<br><span>fluem sozinhas.</span></h1>
+ <p class="hero-lead">A Nexus Flow AI conecta atendimento, qualificação, follow-up e CRM em agentes que respondem rápido, registram tudo e chamam o humano na hora certa.</p>
+ <div class="hero-actions"><a class="primary" href="contato.html">Iniciar Teste Gratuito ↗</a><a class="ghost" href="servicos.html">Ver automações</a></div>
+ <div class="hero-proof"><span><b><span class="counter" data-count="24">0</span>/7</b>atendimento ativo</span><span><b>&lt; <span class="counter" data-count="10">0</span>s</b>primeira resposta</span><span><b><span class="counter" data-count="100">0</span>%</b>conversas registradas</span></div></div>
+ <div class="hero-visual"><span class="visual-label">NEXUS CORE · MALHA DE AGENTES</span><canvas id="nexus-canvas" aria-label="Malha nodal 3D interativa de agentes"></canvas>
+ <div class="agent-card"><span class="status"><i></i> Agente comercial ativo</span><p>Lead qualificado, proposta enviada e tarefa criada no CRM.</p><small>WHATSAPP → CRM → VENDEDOR</small></div></div>
+</section>
+<div class="marquee"><div><span>AGENTES DE ATENDIMENTO ✦ QUALIFICAÇÃO DE LEADS ✦ FOLLOW-UP AUTOMÁTICO ✦ CRM SINCRONIZADO ✦ PROPOSTAS INTELIGENTES ✦ </span><span>AGENTES DE ATENDIMENTO ✦ QUALIFICAÇÃO DE LEADS ✦ FOLLOW-UP AUTOMÁTICO ✦ CRM SINCRONIZADO ✦ PROPOSTAS INTELIGENTES ✦ </span></div></div>
+
+<section class="section shell"><div class="section-head reveal"><div><p class="eyebrow">Automação comercial</p><h2>Um sistema.<br>Todo o funil.</h2></div><p>Não é um chatbot solto respondendo perguntas. É uma operação conectada: cada conversa vira dado, tarefa e próximo passo comercial.</p></div>
+<div class="bento">
+ <article class="wide reveal"><span class="tag">01 / ATENDIMENTO</span><div class="icon">◉</div><h3>Agentes que vendem com contexto</h3><p>Respondem no WhatsApp e no e-mail usando catálogo, regras comerciais e histórico do cliente — sem inventar preço, prazo ou promessa.</p></article>
+ <article class="reveal"><span class="tag">02</span><div class="icon">◎</div><h3>Qualificação instantânea</h3><p>Identifica intenção, urgência, orçamento e perfil antes de passar para o vendedor.</p></article>
+ <article class="tall reveal"><span class="tag">03</span><div class="icon">⬡</div><h3>CRM sempre vivo</h3><p>Contato, etapa, resumo da conversa e próxima tarefa entram automaticamente no funil. O gestor enxerga gargalos sem pedir planilha.</p></article>
+ <article class="reveal"><span class="tag">04</span><div class="icon">↗</div><h3>Follow-up sem esquecimento</h3><p>Lembretes e retomadas no tom da empresa, até o lead responder ou sair do funil.</p></article>
+ <article class="wide reveal"><span class="tag">05 / CONTROLE</span><div class="icon">⌘</div><h3>Humano no comando</h3><p>Limites claros de autonomia, aprovação para mensagens sensíveis e transferência imediata quando a conversa pede uma pessoa.</p></article>
+</div></section>
+
+<section class="section shell"><div class="section-head reveal"><div><p class="eyebrow">Fluxos em ação</p><h2>Escolha o canal.<br>Veja o caminho.</h2></div><p>Simule como um agente Nexus conduz uma oportunidade do primeiro contato até a tarefa do vendedor.</p></div>
+<div class="flow-panel reveal"><div class="flow-tabs">
+<button data-flow="whatsapp"><b>WhatsApp comercial</b><span>Atendimento, qualificação e proposta no canal onde o cliente já está.</span></button>
+<button data-flow="email"><b>E-mail e propostas</b><span>Classificação, rascunhos personalizados e registro automático.</span></button>
+<button data-flow="crm"><b>Funil e CRM</b><span>Etapas, tarefas e alertas para nenhuma oportunidade esfriar.</span></button></div>
+<div class="flow-stage"><p class="eyebrow">Fluxo selecionado</p><h3 id="flow-title"></h3><ol id="flow-steps"></ol><p class="flow-metric" id="flow-metric"></p></div></div></section>
+
+<section class="section cases"><div class="shell"><p class="eyebrow">Cenários de uso</p><div class="case-wrap">
+<article class="case-slide"><div><small>CLÍNICAS E SERVIÇOS</small><blockquote>“A agenda deixa de depender de alguém olhando o WhatsApp o dia inteiro.”</blockquote></div><p>Agente confirma horários, responde dúvidas frequentes, recupera faltas e registra cada paciente no CRM.</p></article>
+<article class="case-slide"><div><small>DISTRIBUIDORAS B2B</small><blockquote>“Pedido, preço e prazo consultados sem travar o vendedor.”</blockquote></div><p>Automação consulta regras comerciais, monta a proposta e chama o consultor só para negociar.</p></article>
+<article class="case-slide"><div><small>EDUCAÇÃO E CURSOS</small><blockquote>“Cada interessado recebe o próximo passo na hora certa.”</blockquote></div><p>Qualificação por objetivo, envio de informações, lembrete de matrícula e follow-up até a decisão.</p></article>
+</div><div class="case-controls"><button id="case-prev" aria-label="Cenário anterior">←</button><button class="case-dot" aria-label="Cenário 1"></button><button class="case-dot" aria-label="Cenário 2"></button><button class="case-dot" aria-label="Cenário 3"></button><button id="case-next" aria-label="Próximo cenário">→</button></div></div></section>
+
+<section class="section shell"><div class="section-head reveal"><div><p class="eyebrow">Impacto estimado</p><h2>Quanto tempo<br>o funil devolve?</h2></div><p>Arraste os controles com os números aproximados da sua operação. É uma simulação demonstrativa, não uma promessa comercial.</p></div>
+<div class="roi reveal"><div class="roi-card"><h3>Sua operação hoje</h3>
+<label>Leads por mês · <span id="leads-value">300</span><input id="leads" type="range" min="30" max="3000" step="10" value="300"></label>
+<label>Horas semanais em tarefas repetitivas · <span id="hours-value">18</span><input id="hours" type="range" min="2" max="60" value="18"></label></div>
+<div class="roi-card"><h3>Com agentes Nexus</h3><div class="roi-result"><div><b id="saved-hours">53</b><span>horas/mês potencialmente automatizadas</span></div><div><b id="extra-leads">69</b><span>leads/mês com resposta e follow-up imediatos</span></div></div><p>Estimativa baseada em automação de 68% das tarefas repetitivas e recuperação de 23% dos leads sem retorno rápido.</p></div></div></section>
+
+<section class="section shell faq-grid"><div class="reveal"><p class="eyebrow">Antes do teste</p><h2>Perguntas de quem vai automatizar.</h2></div><div class="reveal">
+<div class="faq-item"><button aria-expanded="false">O agente substitui meu time comercial?<span>+</span></button><div class="faq-answer"><p>Não. Ele assume resposta rápida, triagem, registro e follow-up. Negociação, relacionamento e decisões sensíveis continuam com pessoas.</p></div></div>
+<div class="faq-item"><button aria-expanded="false">Ele pode inventar preço ou prazo?<span>+</span></button><div class="faq-answer"><p>A operação é configurada com fontes e limites: catálogo, regras e respostas aprovadas. Fora do limite, o agente transfere ou pede aprovação.</p></div></div>
+<div class="faq-item"><button aria-expanded="false">Funciona com meu CRM atual?<span>+</span></button><div class="faq-answer"><p>A implantação começa mapeando canais e ferramentas. Quando há API ou integração disponível, o fluxo sincroniza contatos, etapas e tarefas.</p></div></div>
+<div class="faq-item"><button aria-expanded="false">Como começa o teste gratuito?<span>+</span></button><div class="faq-answer"><p>Você conta o processo atual, escolhemos um fluxo de alto impacto e configuramos o agente com regras reais da empresa para validar em operação.</p></div></div>
+</div></section>
+<section class="shell cta reveal"><h2>Coloque um agente para cuidar do próximo lead.</h2><a class="primary" href="contato.html">Iniciar Teste Gratuito ↗</a></section>
+</main>
+<footer class="footer"><div class="footer-top"><div><a class="brand" href="index.html"><span class="brand-mark">N</span><span>NEXUS FLOW AI<small>AGENTES · AUTOMAÇÃO COMERCIAL</small></span></a><h2>Seu funil,<br>em fluxo contínuo.</h2></div>
+<div class="footer-links"><a href="servicos.html">Soluções</a><a href="sobre.html">A Nexus</a><a href="contato.html">Iniciar Teste Gratuito</a></div>
+<a class="primary" href="contato.html">Falar com a Nexus ↗</a></div>
+<div class="footer-bottom"><span>Nexus Flow AI</span><span>Prévia criada pela ARIAS Tecnologia · ariastecnologias@gmail.com</span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script type="module" src="assets/js/scene3d.js"></script>
+</body></html>
