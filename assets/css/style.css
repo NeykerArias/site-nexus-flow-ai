@@ -36,3 +36,25 @@ body.scrolled .header{background:rgba(3,7,18,.88);box-shadow:0 22px 60px rgba(0,
 @media(max-width:980px){.nav,.header-cta{display:none}#menu-button{display:block}.hero{grid-template-columns:1fr;padding-top:150px}.hero-visual{height:54vh;min-height:420px}.section-head,.flow-panel,.case-slide,.roi,.faq-grid,.contact-layout{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}.footer-top{grid-template-columns:1fr}.service-row{grid-template-columns:52px 44px 1fr}.service-row ul{grid-column:3}.values{grid-template-columns:1fr}.cta{flex-direction:column;align-items:flex-start}.case-wrap{min-height:560px}}
 @media(max-width:620px){.demo-bar{font-size:.63rem}.header{top:38px}.brand small{display:none}.hero{padding-inline:20px;padding-bottom:76px}.hero h1{font-size:3.35rem}.hero-visual{min-height:390px;height:50vh}.shell{width:calc(100% - 32px)}.section{padding:86px 0}.bento{grid-template-columns:1fr}.bento article.wide{grid-column:auto}.bento article.tall{grid-row:auto}.flow-stage,.roi-card{padding:28px 22px}.roi-result{grid-template-columns:1fr}.case-wrap{min-height:620px}.faq-answer p{padding-right:4px}.cta{padding:38px 26px}.footer-bottom{flex-direction:column}.inner-hero{padding:155px 0 64px}.service-row{grid-template-columns:38px 1fr;padding:28px 22px}.service-row .icon{display:none}.service-row ul{grid-column:2}.contact-layout{padding:155px 0 86px;gap:44px}.contact-form{padding:26px 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee div{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+/* Upgrade sênior UX/UI — movimento, profundidade e acabamento */
+::selection{background:#3B82F6;color:#fff}
+:focus-visible{outline:2px solid #7DD3FC;outline-offset:3px;border-radius:8px}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#030712}::-webkit-scrollbar-thumb{background:#1E3A5F;border-radius:99px}
+.reveal{filter:blur(10px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1),filter .9s ease}
+.reveal.visible{filter:blur(0)}
+.bento article,.service-row,.values article,.roi-card,.flow-stage{will-change:transform}
+.bento article:before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(59,130,246,.20),transparent 55%);opacity:0;transition:opacity .35s;pointer-events:none}
+.bento article:hover:before{opacity:1}
+.marquee:hover div{animation-play-state:paused}
+.hero-visual{transform-style:preserve-3d}
+.agent-card{animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.page-curtain{position:fixed;inset:0;z-index:200;display:flex;pointer-events:none}
+.page-curtain span{flex:1;background:linear-gradient(#0B2A4A,#07101F);transform:scaleY(0);transform-origin:top;transition:transform .5s cubic-bezier(.76,0,.24,1)}
+.page-curtain.active span{transform:scaleY(1)}
+.nav a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:2px;background:var(--blue);border-radius:99px;transition:right .35s cubic-bezier(.22,1,.36,1)}
+.nav a:hover:after,.nav a.active:after{right:0}
+.primary,.header-cta{position:relative;overflow:hidden}
+.primary:after,.header-cta:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.primary:hover:after,.header-cta:hover:after{transform:translateX(120%)}
+@media(prefers-reduced-motion:reduce){.agent-card{animation:none}.reveal{filter:none}}
